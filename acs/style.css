@@ -4804,8 +4804,9 @@ header.wp-block-group {
 .acs-gq-review .acs-gq-btn { min-height: 52px; margin-top: 10px; padding: 0 32px; }
 @media (max-width: 781px) { .acs-gq-hero__inner { height: 280px; } .acs-gq-split__photo .acs-shot__frame { height: 320px; } }
 .acs-gq-hero .acs-gq-hero__bg, .acs-gq-hero .acs-gq-hero__bg .acs-shot__frame { background: transparent; box-shadow: none; border: 0; }
-/* The article photo is cropped to 21:9 from a taller photograph; anchor it at the top so heads are
- * never cut (John, 2 Oct: the man's head was cut in the sample guide). Only the bottom is trimmed. */
+/* The article banner shows at its own shape, uncropped (Janet, 2 Dec 2026: her banners are made
+ * 12.958 x 7.75 in, about 5:3, and the old 21:9 crop cut the bottom off). The top anchor below only
+ * matters if a crop is ever added back (John, 2 Oct: heads must never be cut). */
 .acs-res-post-image .wp-block-post-featured-image img { object-position: center top !important; }
 /* Wide screens (1920): the banner is cropped top and bottom; anchor it at the top so heads keep their
  * space, and stop the text column before the laptop (John's 1920 monitor, 2 Oct). */

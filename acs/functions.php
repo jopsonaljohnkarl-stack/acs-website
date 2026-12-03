@@ -603,6 +603,21 @@ add_filter(
 	2
 );
 
+/*
+ * AUTHOR PAGES STAY OUT OF THE SITEMAP (3 Dec 2026). The site redirects
+ * /resources/author/<name>/ to /resources/, and WordPress lists every author
+ * with a published article in wp-sitemap-users-1.xml. The first article
+ * (2 Dec) put a redirecting address in the sitemap; check-prod.sh caught it.
+ */
+add_filter(
+	'wp_sitemaps_add_provider',
+	function ( $provider, $name ) {
+		return 'users' === $name ? false : $provider;
+	},
+	10,
+	2
+);
+
 add_filter(
 	'wp_sitemaps_posts_query_args',
 	function ( $args, $post_type ) {
